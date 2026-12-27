@@ -1,0 +1,13 @@
+Binwick
+Copyright 2026 Mine the Gap Consulting LLC
+
+This product includes software developed by Mine the Gap Consulting LLC.
+
+Licensed under the Apache License, Version 2.0.
+
+The built app also includes these, under their own licenses:
+- React (MIT)
+- wa-sqlite (MIT), containing SQLite (public domain)
+- IBM Plex Sans and IBM Plex Mono (SIL Open Font License 1.1)
+
+Their full license texts are in public/licenses.txt, which ships with the built app.

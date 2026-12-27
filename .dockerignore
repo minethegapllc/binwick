@@ -1,0 +1,9 @@
+# Only what the build needs goes in.
+*
+!package.json
+!package-lock.json
+!index.html
+!vite.config.js
+!public
+!src
+!nginx.conf

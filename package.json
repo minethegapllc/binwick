@@ -1,0 +1,30 @@
+{
+  "name": "binwick",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Simple part libraries and nested assembly trees built for the workbench.",
+  "type": "module",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test tests/unit/*.test.js",
+    "test:browser": "playwright test"
+  },
+  "dependencies": {
+    "@fontsource-variable/ibm-plex-sans": "^6.0.0",
+    "@fontsource/ibm-plex-mono": "^6.0.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "wa-sqlite": "^1.0.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@vitejs/plugin-react": "^6.4.0",
+    "vite": "^8.4.6"
+  }
+}

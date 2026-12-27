@@ -1,0 +1,13 @@
+name: binwick
+
+services:
+  binwick:
+    build: .
+    image: binwick
+    container_name: binwick
+    # Keep port 5173: browsers tie saved work to the address, port included.
+    # 127.0.0.1 means only this computer can open it.
+    ports:
+      - "127.0.0.1:5173:80"
+    # Starts again with Docker Desktop, unless you stopped it yourself.
+    restart: unless-stopped

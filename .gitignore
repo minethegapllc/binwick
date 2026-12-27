@@ -1,0 +1,20 @@
+# dependencies
+node_modules/
+
+# build and test output
+dist/
+test-results/
+playwright-report/
+
+# local databases
+*.db
+*.sqlite
+
+# editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# logs
+*.log

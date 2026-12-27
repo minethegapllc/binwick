@@ -1,0 +1,31 @@
+{
+  "format": "binwick/bom",
+  "format_version": 1,
+  "exported_at": "2026-01-01T00:00:00.000Z",
+  "root": "WLD-100",
+  "notes": "Synthetic demo data.",
+  "items": [
+    {
+      "part_number": "WLD-100", "kind": "assembly", "description": "Sample weldment", "rev": "A",
+      "material": "", "vendor": "", "unit_cost": 0,
+      "lines": [{ "part_number": "FRM-001", "qty": 1, "notes": "" }]
+    },
+    {
+      "part_number": "FRM-001", "kind": "assembly", "description": "Base frame weldment", "rev": "A",
+      "material": "A36", "vendor": "", "unit_cost": 0,
+      "extra": { "unit_weight": 42, "profile": "weldment", "finish": "paint" },
+      "lines": [{ "part_number": "PLT-010", "qty": 2, "notes": "" }]
+    },
+    {
+      "part_number": "PLT-010", "kind": "assembly", "description": "Mounting plate with hardware", "rev": "A",
+      "material": "A36", "vendor": "", "unit_cost": 0,
+      "extra": { "unit_weight": 6.2, "profile": "plate", "thickness": 0.25 },
+      "lines": [{ "part_number": "HW-050", "qty": 4, "notes": "Grade 5" }]
+    },
+    {
+      "part_number": "HW-050", "kind": "part", "description": "Hex bolt 1/2-13 x 1.5", "rev": "A",
+      "material": "", "vendor": "", "unit_cost": 0.32,
+      "extra": { "unit_weight": 0.08, "finish": "zinc" }
+    }
+  ]
+}
